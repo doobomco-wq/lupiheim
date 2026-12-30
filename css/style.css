@@ -666,3 +666,52 @@ body.menu-open .header{background:var(--mint-soft)}
 .bio__partner{margin-top:14px;font-size:14px;color:var(--text-light)}
 .bio__partner b{color:var(--text)}
 @media (max-width:1000px){.bio__grid{grid-template-columns:1fr}.bio__photo{position:relative;top:0;max-width:380px;margin:0 auto}.bio__groups{grid-template-columns:1fr}}
+
+/* ===== 12-30 수정: 글자색 차분하게 (강조는 굵기로, 색은 줄임) ===== */
+:root{--ink-soft:#5E7570}
+.h2 b,.hero__h1 em,.philo__title b,.manifesto .mw.key.on,.value h3,.card--hero h3,.finder__name,.cta h2,.device h3,.bio__group h3,.bio__quote,.sig__info h3,.stats b,.float-card b,.bar b,.rv__card p b,.promise p b,.programs__note b,.sign b,.acc details[open] summary,.step__char{color:var(--text)!important}
+.h2 b,.philo__title b,.hero__h1 em{font-weight:600}
+.sig__title,.sig__title .c{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;-webkit-text-fill-color:var(--text)!important;color:var(--text)!important}
+.label,.label--deep,.eyebrow,.hero__kw,.card__cat,.card__who,.card--hero .card__who,.card--hero .price,.why__num,.finder__tag,.moment>span,.info dt,.quote cite,.rv__card cite,.value__no,.device__tag,.device h3 small,.device__progs span,.bio__photo figcaption,.bio__name small,.footer__sns,.fc3 .mini,.brand__name small,.stats span,.sig__meta span,.time,.moments__photos figcaption,.person h3 span,.bio__name span,.swipe-hint,.nav a.is-active,.link-arrow,.card--hero .card__badge{color:var(--ink-soft)!important}
+.label::before{background:var(--mint-soft)}
+.bio__quote{border-left-color:var(--mint-soft)}
+
+/* ===== 12-30 정리: 단색 · 절제된 디자인 ===== */
+/* 배경: 그라데이션/빛 번짐 제거 */
+.orbs,.sig__bg,.card::before,.card--hero::before,.device__photo::before,.finder__result::after,.step__char::after{display:none!important}
+.programs,.location,.bio,.devices{background:var(--ivory)!important}
+.why,.story,.finder,.moments,.faq{background:var(--ivory)}
+.signature,.cta{background:var(--mint-soft)!important}
+.reviews{background:var(--ivory)!important;border-block:1px solid var(--line)}
+.progress span{background:var(--mint)!important}
+.bar i::after{background:var(--mint)!important}
+/* 카드: 단색 + 얇은 선, 색 그림자 제거 */
+.value,.device,.bio__group,.why__card,.card,.person,.sig__info,.finder__result{background:#FFFDF8!important;border:1px solid rgba(51,51,51,.09)!important;box-shadow:none!important}
+.card--hero{background:var(--mint-soft)!important;border:1px solid rgba(51,51,51,.08)!important}
+.card--hero .time,.card--hero .card__badge{background:#FFFDF8!important}
+.why__card:hover,.card:hover,.device:hover,.bio__group:hover{transform:none!important;box-shadow:none!important;border-color:rgba(51,51,51,.22)!important;background:#FFFDF8!important}
+.device__photo{background:var(--ivory)!important}
+.device__photo img{mix-blend-mode:normal!important}
+.promise{border:1px solid rgba(51,51,51,.09)!important;background:#FFFDF8}
+/* 사진 그림자: 아주 옅은 회색으로 */
+.hero__photo,.bio__photo img,.story__sub,.awards figure,.moments__photos figure{box-shadow:0 18px 40px -28px rgba(0,0,0,.25)!important}
+.float-card{background:#FFFDF8!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:1px solid rgba(51,51,51,.08)!important;box-shadow:0 10px 24px -18px rgba(0,0,0,.3)!important}
+/* 버튼: 그림자 제거 */
+.btn--primary{box-shadow:none!important}
+.eyebrow{background:transparent!important;backdrop-filter:none!important;border-color:rgba(51,51,51,.14)!important}
+.dot{animation:none!important;box-shadow:none!important}
+/* 작은 동그라미 배지 정리 */
+.step__char{background:#FFFDF8!important;border:1px solid rgba(51,51,51,.1)}
+.signature .step{background:#FFFDF8}
+.chip{border-color:rgba(51,51,51,.18)!important}
+.chip.is-on{background:var(--mint-soft)!important;border-color:var(--mint-soft)!important}
+.tabs__pill{background:var(--mint-soft)!important}
+.label::before{background:rgba(51,51,51,.25)!important}
+.hero__h1 em::after{background:var(--mint-soft)!important;opacity:.8}
+
+.step,.signature .step{box-shadow:none!important;border:1px solid rgba(51,51,51,.08)!important}
+.sig__photo{box-shadow:0 18px 40px -28px rgba(0,0,0,.25)!important}
+.sig__line{display:none!important}
+.value__icon{box-shadow:none!important;border:1px solid rgba(51,51,51,.1);background:#FFFDF8!important}
+
+.mw{opacity:1!important;color:inherit!important;transition:none!important}
